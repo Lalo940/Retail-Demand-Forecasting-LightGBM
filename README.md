@@ -1,5 +1,7 @@
 # 📊 Optimización de Pronósticos en Retail con Machine Learning (LightGBM)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/15DW8yJ-p2Gp4KWacA3CmBIDHD6xnUK0U?usp=sharing)
+
 ## 🎯 Contexto y Desafío
 En el sector retail, los errores de pronóstico se traducen directamente en costos por exceso de inventario o pérdidas por quiebres de stock. El objetivo de este proyecto fue desarrollar un modelo predictivo avanzado capaz de entender estacionalidades agresivas, tendencias dinámicas y anomalías macroeconómicas en un dataset real de ventas de la industria, superando las limitaciones de los métodos tradicionales de planeación.
 
